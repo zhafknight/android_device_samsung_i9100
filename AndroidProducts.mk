@@ -1,5 +1,7 @@
+
 PRODUCT_MAKEFILES := $(LOCAL_DIR)/omni_n7000.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_n7000-eng \
-    omni_n7000-userdebug
+    omni_i9100-eng \
+    omni_i9100-userdebug
+

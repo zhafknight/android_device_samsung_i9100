@@ -1,3 +1,4 @@
+
 #
 #	This file is part of the OrangeFox Recovery Project
 #
@@ -7,7 +8,7 @@
 
 #set -o xtrace
 
-FDEVICE="n7000"
+FDEVICE="i9100"
 
 fox_get_target_device() {
 	if echo "$BASH_SOURCE" | grep -q "/$FDEVICE/"; then
@@ -57,3 +58,4 @@ else
 	fi
 
 fi
+
