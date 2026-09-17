@@ -49,6 +49,7 @@ TARGET_USERIMAGES_USE_F2FS := false
 BOARD_SUPPRESS_SECURE_ERASE := true
 
 # TWRP specific build flags
+TW_THEME := portrait_hdpi
 TW_INCLUDE_REPACKTOOLS := true
 TW_INCLUDE_RESETPROP := true
 TARGET_USES_MKE2FS := true
